@@ -70,7 +70,7 @@
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=DarshanHegdeP&layout=compact&theme=tokyonight&hide=ShaderLab,HTML,CSS"/>
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=DarshanHegdeP&layout=compact&theme=tokyonight"/>
 </p>
 
 ---

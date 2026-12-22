@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-🎓 MCA Student passionate about backend engineering and scalable application development.  
+🎓 Software Engineer passionate about backend engineering and scalable application development.  
 💻 Strong experience in building full-stack applications using MERN Stack and Java ecosystems.  
 🔐 Interested in backend architecture, RESTful APIs, authentication systems, security tools, and scalable system design.  
 🧠 Strong foundation in OOP, databases, API integration, and modern web technologies.  

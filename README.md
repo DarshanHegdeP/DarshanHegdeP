@@ -62,7 +62,7 @@
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=DarshanHegdeP&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=DarshanHegdeP&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
 </p>
 
 <p align="center">
@@ -70,21 +70,29 @@
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=DarshanHegdeP&layout=compact&theme=tokyonight"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DarshanHegdeP&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
 
 # 📈 Contribution Graph
 
-[![Darshan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=DarshanHegdeP&theme=tokyo-night)](https://github.com/DarshanHegdeP)
+<p align="center">
+  <a href="https://github.com/DarshanHegdeP">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=DarshanHegdeP&theme=tokyo-night"
+      alt="Darshan's GitHub Activity Graph"/>
+  </a>
+</p>
 
 ---
 
 # 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DarshanHegdeP&theme=tokyonight&row=1&column=6"/>
+  <img
+    src="https://gitshine.com/trophy?username=DarshanHegdeP&theme=tokyonight&row=1&column=6"
+    alt="GitHub Trophies"/>
 </p>
 
 ---

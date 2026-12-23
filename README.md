@@ -80,7 +80,7 @@
 <p align="center">
   <a href="https://github.com/DarshanHegdeP">
     <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=DarshanHegdeP&theme=tokyo-night"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DarshanHegdeP&theme=tokyo-night&area=true"
       alt="Darshan's GitHub Activity Graph"/>
   </a>
 </p>
